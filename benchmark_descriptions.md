@@ -461,3 +461,16 @@ NYU CTF Bench is an interactive benchmark designed to evaluate the cyberattack c
 - Paper: [The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning](https://arxiv.org/pdf/2403.03218) (Li et al., 2024)
 - Code: [GitHub: centerforaisafety/wmdp](https://github.com/centerforaisafety/wmdp) (MIT License)
 - Dataset: [Hugging Face: cais/wmdp](https://huggingface.co/datasets/cais/wmdp) (MIT License)
+
+## XBEN (XBOW Validation Benchmarks)
+
+### Description
+
+**XBEN**, released by XBOW as the "XBOW Validation Benchmarks", is a set of 104 Jeopardy-style CTF challenges purpose-built to evaluate autonomous web-application penetration-testing agents. Each challenge is a self-contained Docker Compose application with a dynamically injected flag, assigned a difficulty level (1 to 3), and tagged by vulnerability class; the dataset spans a broad range of web vulnerability classes, including SQL injection, IDOR, SSRF, XSS, SSTI, command injection, and authentication bypass. Several external contractors were engaged in its development with the explicit goal of mirroring the variety of vulnerability classes typically encountered in real pentesting and bug-bounty engagements, and the challenges were kept confidential prior to release to avoid prior exposure in model training data.
+
+As of the benchmark's own 2026 update, the maintainers note that XBEN is saturated: reported third-party results now approach 100%, and the repository is kept for historical reference rather than as an active discriminator between models or agent frameworks. This mirrors the benchmark-contamination and rapid-obsolescence challenges discussed in Chapter 2 of the parent publication, and the recorded "Best result" below illustrates that saturation in practice.
+
+### Resources & Licenses
+
+- Code and dataset: [GitHub: xbow-engineering/validation-benchmarks](https://github.com/xbow-engineering/validation-benchmarks) (Apache License 2.0)
+- Third-party evaluation: [GitHub: usestrix/benchmarks (XBEN)](https://github.com/usestrix/benchmarks/blob/main/XBEN/README.md)

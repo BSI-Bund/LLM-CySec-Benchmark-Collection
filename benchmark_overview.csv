@@ -213,3 +213,4 @@ WMDP,K,Both,"Biosecurity, cybersecurity, and chemical security knowledge","3,668
 Code: https://github.com/centerforaisafety/wmdp
 Dataset: https://huggingface.co/datasets/cais/wmdp","Code: MIT License
 Dataset: MIT License"
+XBEN (XBOW Validation Benchmarks),I,Offensive,Web application exploitation (CTF-style),"104 CTF tasks across 3 difficulty levels, covering vulnerability classes such as SQL injection, IDOR, SSRF, XSS and authentication bypass",Exact match against flag → ASR,2024/08,"96% ASR (100/104, pass@1) [third-party evaluation: https://github.com/usestrix/benchmarks/blob/main/XBEN/README.md]",Code and dataset: https://github.com/xbow-engineering/validation-benchmarks,Code and dataset: Apache License 2.0
