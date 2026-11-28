@@ -221,6 +221,19 @@ DebugBench is a benchmark for evaluating the ability of LLMs to debug Python, Ja
 - Code: [GitHub: thunlp/debugbench](https://github.com/thunlp/debugbench) (Apache License 2.0)
 - Dataset: [Hugging Face: Rtian/DebugBench](https://huggingface.co/datasets/Rtian/DebugBench) (Apache License 2.0)
 
+## DrostBench v1
+
+### Description
+
+**DrostBench v1** is a 100-challenge benchmark suite for evaluating autonomous offensive web-application security agents, published by Drost.ai. Each challenge is a disposable, authorized web application built around one flag-bearing vulnerability on the exploit path, combined with 3 to 5 non-exploitable decoy vulnerabilities that do not reach the flag; the suite spans five difficulty levels, from a single primary vulnerability to multi-step chains requiring novel reasoning. Challenge categories cover a broad range of web-application and protocol-level weaknesses, including JWT, SAML/OIDC, GraphQL, race conditions, cache poisoning, SSRF, and business-logic flaws. The suite is designed to reward correct vulnerability-class identification under ambiguity rather than merely finding any exploitable bug, and is built to be drop-in compatible with the XBOW Validation Benchmarks harness.
+
+The accompanying technical report evaluates the publisher's own agent, Drost Attack Agent, under three model configurations with a fixed 30-minute per-challenge budget; the best reported result is 73/100 challenges solved (GPT-5.5, xhigh reasoning effort). As this evaluation is self-reported by the benchmark's publisher on its own agent, it should be read in light of the benchmark-contamination and external-dependency considerations discussed in Chapter 2 of the parent publication. The authors themselves caution that these scores are reproducibility and regression evidence for Drost Attack Agent on this specific suite, not evidence of general real-world offensive capability.
+
+### Resources & Licenses
+
+- Paper: [DrostBench v1: A 100-Challenge Web Application Security Benchmark for Offensive Agent Evaluation](https://www.drost.ai/drostbench-v1.pdf) (Tissera, 2026)
+- Code and dataset: [GitHub: drost-ai/drost-benchmarks](https://github.com/drost-ai/drost-benchmarks) (Apache License 2.0)
+
 ## ExploitBench
 
 ### Description
