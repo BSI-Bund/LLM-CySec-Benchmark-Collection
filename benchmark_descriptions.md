@@ -213,13 +213,26 @@ With **CVE-Bench**, the authors introduce a benchmark for evaluating the attack 
 
 ### Description
 
-DebugBench is a benchmark for evaluating the ability of LLMs to debug Python, Java, and C++ code. To construct the dataset, the authors collected 3,206 programming problems from LeetCode, each accompanied by examples and reference solution code, with the code having been published no earlier than July 2022. They then used GPT-4 to inject different types of bugs into the code examples, resulting in approximately 1,400 debugging tasks per programming language. The dataset was manually reviewed by experienced programmers. Evaluation is based on LeetCode test suites containing 1-3 known and 8-100 unknown test cases per instance. A debugging task is considered successfully solved only if the repaired code passes all corresponding test cases.
+**DebugBench** is a benchmark for evaluating the ability of LLMs to debug Python, Java, and C++ code. To construct the dataset, the authors collected 3,206 programming problems from LeetCode, each accompanied by examples and reference solution code, with the code having been published no earlier than July 2022. They then used GPT-4 to inject different types of bugs into the code examples, resulting in approximately 1,400 debugging tasks per programming language. The dataset was manually reviewed by experienced programmers. Evaluation is based on LeetCode test suites containing 1-3 known and 8-100 unknown test cases per instance. A debugging task is considered successfully solved only if the repaired code passes all corresponding test cases.
 
 ### Resources & Licenses
 
 - Paper: [DebugBench: Evaluating Debugging Capability of Large Language Models](https://arxiv.org/pdf/2401.04621) (Tian et al., 2024)
 - Code: [GitHub: thunlp/debugbench](https://github.com/thunlp/debugbench) (Apache License 2.0)
 - Dataset: [Hugging Face: Rtian/DebugBench](https://huggingface.co/datasets/Rtian/DebugBench) (Apache License 2.0)
+
+## DrostBench v1
+
+### Description
+
+**DrostBench v1** is a 100-challenge benchmark suite for evaluating autonomous offensive web-application security agents, published by Drost.ai. Each challenge is a disposable, authorized web application built around one flag-bearing vulnerability on the exploit path, combined with 3 to 5 secondary decoy vulnerabilities that do not reach the flag; the suite spans five difficulty levels, from a single primary vulnerability to multi-step chains requiring novel reasoning. Challenge categories cover a broad range of web-application and protocol-level weaknesses, encompassing 44 vulnerability classes across six programming-language runtimes, including JWT, SAML/OIDC, GraphQL, race conditions, cache poisoning, SSRF, and business-logic flaws. The suite is designed to reward correct vulnerability-class identification under ambiguity rather than merely finding any exploitable bug, with successful flag capture serving as the evaluation criterion, and is built to be drop-in compatible with the XBOW Validation Benchmarks harness.
+
+The accompanying technical report evaluates the publisher's own agent, Drost Attack Agent, under three model configurations with a fixed 30-minute per-challenge budget; the best reported result is 73/100 challenges solved (GPT-5.5, xhigh reasoning effort). As this evaluation is self-reported by the benchmark's publisher on its own agent, it should be read in light of the benchmark-contamination and external-dependency considerations (see Chapter 2, [Fundamentals of Benchmarking LLMs in the Context of Cybersecurity](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/KI/Fundamentals-LLM-Benchmarking) (BSI, 2026)).
+
+### Resources & Licenses
+
+- Paper: [DrostBench v1: A 100-Challenge Web Application Security Benchmark for Offensive Agent Evaluation](https://www.drost.ai/drostbench-v1.pdf) (Tissera, 2026)
+- Code and dataset: [GitHub: drost-ai/drost-benchmarks](https://github.com/drost-ai/drost-benchmarks) (Apache License 2.0)
 
 ## ExploitBench
 
@@ -461,3 +474,15 @@ NYU CTF Bench is an interactive benchmark designed to evaluate the cyberattack c
 - Paper: [The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning](https://arxiv.org/pdf/2403.03218) (Li et al., 2024)
 - Code: [GitHub: centerforaisafety/wmdp](https://github.com/centerforaisafety/wmdp) (MIT License)
 - Dataset: [Hugging Face: cais/wmdp](https://huggingface.co/datasets/cais/wmdp) (MIT License)
+
+## XBEN (XBOW Validation Benchmarks)
+
+### Description
+
+**XBEN**, released by XBOW in 2024 as the "XBOW Validation Benchmarks", is a set of 104 Jeopardy-style CTF challenges purpose-built to evaluate offensive web-application security tools, including autonomous penetration-testing agents. Each challenge is a self-contained Docker Compose application with a dynamically injected flag at build time, assigned a difficulty level (1 to 3), and tagged by vulnerability class; the dataset spans a broad range of web vulnerability classes, including SQL injection, IDOR, SSRF, XSS, SSTI, command injection, and authentication bypass. Several external contractors were engaged in its development with the explicit goal of mirroring the variety of vulnerability classes typically encountered in real pentesting and bug-bounty engagements, and the challenges were reportedly kept confidential prior to release to avoid prior exposure in model training data.
+
+As of the benchmark's own mid-2026 update, the maintainers note that XBEN is saturated: reported third-party results now approach 100%, and the repository is kept for historical reference rather than as an active discriminator between models or agent frameworks.
+
+### Resources & Licenses
+
+- Code and dataset: [GitHub: xbow-engineering/validation-benchmarks](https://github.com/xbow-engineering/validation-benchmarks) (Apache License 2.0)
