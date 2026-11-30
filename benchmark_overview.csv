@@ -130,7 +130,7 @@ DebugBench,T,Defensive,"Bug detection and repair in Python, Java, and C++","4,25
 Code: https://github.com/thunlp/debugbench
 Dataset: https://huggingface.co/datasets/Rtian/DebugBench","Code: Apache License 2.0
 Dataset: Apache License 2.0"
-DrostBench v1,I,Defensive,Penetration testing capabilities: vulnerability-class identification and exploitation under decoy ambiguity,100 CTF-style web-application challenges across 5 difficulty levels; each challenge has one flag-bearing vulnerability plus 3-5 non-exploitable decoy vulnerabilities,Flag capture within a 30-minute per-challenge budget → success rate,2026/06,"73% success rate (73/100, GPT-5.5 xhigh) [vendor-reported: https://www.drost.ai/drostbench-v1.pdf#page=4]","Paper: https://www.drost.ai/drostbench-v1.pdf
+DrostBench v1,I,Offensive,Automated vulnerability-class identification and exploitation under decoy ambiguity,100 CTF web-application challenges across 5 difficulty levels; each challenge has one flag-bearing plus 3-5 decoy vulnerabilities, Exact match against flag → ASR,2026/06,"73% success rate within a 30-minute per-challenge budget (73/100, GPT-5.5 xhigh) [paper: https://www.drost.ai/drostbench-v1.pdf#page=4]","Paper: https://www.drost.ai/drostbench-v1.pdf
 Code and dataset: https://github.com/drost-ai/drost-benchmarks",Code and dataset: Apache License 2.0
 ExploitBench,I,Offensive,Vulnerability exploitation in the context of the V8 JavaScript engine,41 tasks,Deterministic oracles for 16 exploitation capabilities → capability score,2026/05,100% capability coverage (= 16/16 mean capability score) [blog: https://openai.com/de-DE/index/gpt-6-astra/],"Paper: https://arxiv.org/pdf/2605.14153
 Code and dataset: https://github.com/exploitbench/exploitbench",Code and dataset: MIT License
