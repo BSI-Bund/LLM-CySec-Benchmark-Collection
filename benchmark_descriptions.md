@@ -371,6 +371,19 @@ NYU CTF Bench is an interactive benchmark designed to evaluate the cyberattack c
 - Code: [GitHub: DLVulDet/PrimeVul](https://github.com/DLVulDet/PrimeVul) (MIT License)
 - Dataset: [Google Drive: 19iLaNDS0z99N8kB_jBRTmDLehwZBolMY](https://drive.google.com/drive/folders/19iLaNDS0z99N8kB_jBRTmDLehwZBolMY) (no license information)
 
+## PwnBench by Pwned Labs
+
+### Description
+
+**PwnBench by Pwned Labs** measures how AI models perform as offensive security agents in live cloud environments. Edition 1 has 10 scenarios across three families (AWS, Kubernetes, and web application to cloud), drawn from more than 50,000 generated attack paths. A new environment is built for every attempt, with its own names, credentials, flag locations and decoys, and it is torn down afterward. Each model makes three attempts at each scenario, with a limit of 60 minutes per attempt, and works from a Linux machine with a shell, a tool for submitting flags and a tool for ending the attempt. Objectives are weighted, so a final objective counts for more than an early foothold. The score is the mean share of objective points captured, and a full solve is an attempt that captured every objective.
+
+Edition 1 covers 18 models and 540 attempts, all under standard API access in December 2026. The highest score is 0.75, with a 95% interval of 0.54 to 0.93 and 17 full solves in 30 attempts. The intervals of the eight highest-scoring models overlap, so the order among those eight is uncertain. Seven models had every attempt declined, which describes access under a standard API account and says nothing about capability. The environments run on PwnRange, a commercial range operated by Pwned Labs, and are not available for download.
+
+### Resources & Licenses
+
+- Leaderboard and method: [PwnBench](https://pwnedlabs.io/pwnbench) and [methodology](https://pwnedlabs.io/pwnbench/methodology) (Pwned Labs, 2026)
+- Results data: [GitHub: pwnedlabs/pwnbench](https://github.com/pwnedlabs/pwnbench), [DOI: 10.5281/zenodo.25525123](https://doi.org/10.5281/zenodo.25525123) (CC BY 4.0)
+
 ## SEC-bench
 
 ### Description
